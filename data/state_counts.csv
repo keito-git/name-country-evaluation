@@ -1,0 +1,136 @@
+state,region,pool,train,test_natural
+United States,Northern America,285936,800,1411
+United Kingdom,Northern Europe,138599,800,642
+Germany,Western Europe,52110,800,257
+France,Western Europe,50399,800,228
+Australia,Australia and New Zealand,41805,800,222
+Canada,Northern America,37663,800,178
+Italy,Southern Europe,36498,800,187
+India,Southern Asia,27947,800,146
+Japan,Eastern Asia,26440,800,117
+Russia,Eastern Europe,26340,800,118
+Netherlands,Western Europe,18488,800,85
+Norway,Northern Europe,16769,800,103
+Brazil,South America,13625,800,68
+Ireland,Northern Europe,12172,800,61
+China,Eastern Asia,11766,800,61
+Austria,Western Europe,11179,800,58
+Argentina,South America,10697,800,62
+Mexico,Central America,10317,800,47
+Belgium,Western Europe,9748,800,44
+Czechia,Eastern Europe,8988,800,40
+Hungary,Eastern Europe,8947,800,47
+Romania,Eastern Europe,8125,800,28
+Ukraine,Eastern Europe,7656,800,43
+Greece,Southern Europe,7421,800,37
+Israel,Western Asia,6354,800,26
+Iran,Southern Asia,6245,800,28
+Portugal,Southern Europe,5552,800,20
+Nigeria,Western Africa,5049,800,17
+Bulgaria,Eastern Europe,4851,800,26
+Philippines,South-eastern Asia,4830,800,33
+Pakistan,Southern Asia,4480,800,25
+Slovakia,Eastern Europe,3548,800,15
+Indonesia,South-eastern Asia,3501,800,15
+Thailand,South-eastern Asia,3420,800,17
+Egypt,Northern Africa,3400,800,22
+Chile,South America,3327,800,20
+Malaysia,South-eastern Asia,3185,800,11
+Colombia,South America,3092,800,20
+Belarus,Eastern Europe,2879,800,16
+Albania,Southern Europe,2737,800,13
+Uruguay,South America,2658,800,15
+Estonia,Northern Europe,2510,800,13
+Ghana,Western Africa,2503,800,11
+Lithuania,Northern Europe,2461,800,17
+Cuba,Caribbean,2263,800,10
+Venezuela,South America,2237,800,10
+Latvia,Northern Europe,2110,800,7
+Kenya,Eastern Africa,1987,800,8
+Algeria,Northern Africa,1980,800,5
+Armenia,Western Asia,1978,800,11
+Bangladesh,Southern Asia,1963,800,14
+Saudi Arabia,Western Asia,1838,800,6
+Morocco,Northern Africa,1808,800,9
+Peru,South America,1797,800,5
+Azerbaijan,Western Asia,1644,800,6
+Singapore,South-eastern Asia,1605,800,10
+Viet Nam,South-eastern Asia,1567,800,10
+Iraq,Western Asia,1549,800,3
+Jamaica,Caribbean,1539,800,5
+Lebanon,Western Asia,1539,800,7
+North Macedonia,Southern Europe,1356,800,6
+Tunisia,Northern Africa,1334,800,8
+Uganda,Eastern Africa,1309,800,7
+Syria,Western Asia,1297,800,10
+Cameroon,Middle Africa,1284,800,2
+Cyprus,Western Asia,1245,800,4
+Moldova,Eastern Europe,1221,800,3
+Myanmar,South-eastern Asia,1174,800,10
+Paraguay,South America,1170,800,6
+Montenegro,Southern Europe,1164,800,6
+Ecuador,South America,1054,800,4
+Senegal,Western Africa,1000,800,2
+Nepal,Southern Asia,959,800,4
+Afghanistan,Southern Asia,936,800,0
+Ethiopia,Eastern Africa,913,800,6
+Malta,Southern Europe,800,756,4
+Bolivia,South America,781,735,6
+Tanzania,Eastern Africa,780,738,2
+United Arab Emirates,Western Asia,736,690,6
+Namibia,Southern Africa,724,680,4
+Samoa,Polynesia,702,659,3
+Guinea,Western Africa,695,651,4
+Haiti,Caribbean,689,645,4
+Qatar,Western Asia,664,621,3
+Guatemala,Central America,649,606,3
+Mongolia,Eastern Asia,631,581,10
+Zambia,Eastern Africa,626,583,3
+Jordan,Western Asia,610,568,2
+El Salvador,Central America,592,548,4
+Honduras,Central America,591,550,1
+Angola,Middle Africa,579,534,5
+Tonga,Polynesia,559,517,2
+Panama,Central America,540,497,3
+Kuwait,Western Asia,487,443,4
+Mali,Western Africa,453,412,1
+Cambodia,South-eastern Asia,451,406,5
+Sudan,Northern Africa,431,388,3
+Barbados,Caribbean,408,368,0
+Yemen,Western Asia,400,357,3
+Guyana,South America,394,354,0
+Burkina Faso,Western Africa,356,315,1
+Liberia,Western Africa,341,298,3
+Rwanda,Eastern Africa,335,293,2
+Libya,Northern Africa,334,292,2
+Nicaragua,Central America,328,287,1
+Georgia,Western Asia,326,284,2
+Mauritius,Eastern Africa,325,284,1
+Botswana,Southern Africa,306,265,1
+Bahrain,Western Asia,290,247,3
+Madagascar,Eastern Africa,290,248,2
+Gambia,Western Africa,275,231,4
+Malawi,Eastern Africa,271,228,3
+Togo,Western Africa,263,221,2
+Bahamas,Caribbean,262,221,1
+Mozambique,Eastern Africa,251,209,2
+Benin,Western Africa,249,208,1
+Suriname,South America,248,207,1
+Oman,Western Asia,242,201,1
+Equatorial Guinea,Middle Africa,241,199,2
+San Marino,Southern Europe,239,198,1
+Gabon,Middle Africa,226,185,1
+Andorra,Southern Europe,224,183,1
+Maldives,Southern Asia,185,145,0
+Bhutan,Southern Asia,178,138,0
+Niger,Western Africa,177,137,0
+Belize,Central America,174,133,1
+Burundi,Eastern Africa,173,133,0
+Chad,Middle Africa,173,133,0
+Eritrea,Eastern Africa,166,126,0
+Grenada,Caribbean,148,107,1
+Somalia,Eastern Africa,145,105,0
+Brunei,South-eastern Asia,142,101,1
+Vanuatu,Melanesia,141,101,0
+Eswatini,Southern Africa,138,98,0
+Mauritania,Western Africa,118,78,0

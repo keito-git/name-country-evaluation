@@ -1,0 +1,174 @@
+nana_label,raw_count,state,region_m49,continent_m49,decision
+American,302215,United States,Northern America,Americas,included
+English,96449,United Kingdom,Northern Europe,Europe,included
+British,57403,United Kingdom,Northern Europe,Europe,included
+German,52986,Germany,Western Europe,Europe,included
+French,51052,France,Western Europe,Europe,included
+Australian,50670,Australia,Australia and New Zealand,Oceania,included
+Canadian,42691,Canada,Northern America,Americas,included
+Italian,36671,Italy,Southern Europe,Europe,included
+Indian,28365,India,Southern Asia,Asia,included
+Russian,26593,Russia,Eastern Europe,Europe,included
+Japanese,26520,Japan,Eastern Asia,Asia,included
+Dutch,18645,Netherlands,Western Europe,Europe,included
+Norwegian,16891,Norway,Northern Europe,Europe,included
+Irish,14806,Ireland,Northern Europe,Europe,included
+Brazilian,14043,Brazil,South America,Americas,included
+Chinese,11868,China,Eastern Asia,Asia,included
+Austrian,11490,Austria,Western Europe,Europe,included
+Argentine,11158,Argentina,South America,Americas,included
+Mexican,10810,Mexico,Central America,Americas,included
+Belgian,9884,Belgium,Western Europe,Europe,included
+Korean,9871,,,,excluded: label denotes more than one state
+Czech,9056,Czechia,Eastern Europe,Europe,included
+Hungarian,9026,Hungary,Eastern Europe,Europe,included
+Romanian,8189,Romania,Eastern Europe,Europe,included
+Ukrainian,7748,Ukraine,Eastern Europe,Europe,included
+Greek,7469,Greece,Southern Europe,Europe,included
+Welsh,6588,United Kingdom,Northern Europe,Europe,included
+Israeli,6437,Israel,Western Asia,Asia,included
+Iranian,6263,Iran,Southern Asia,Asia,included
+Portuguese,5918,Portugal,Southern Europe,Europe,included
+Nigerian,5075,Nigeria,Western Africa,Africa,included
+Filipino,4910,Philippines,South-eastern Asia,Asia,included
+Bulgarian,4908,Bulgaria,Eastern Europe,Europe,included
+Pakistani,4703,Pakistan,Southern Asia,Asia,included
+Slovak,3584,Slovakia,Eastern Europe,Europe,included
+Chilean,3548,Chile,South America,Americas,included
+Indonesian,3525,Indonesia,South-eastern Asia,Asia,included
+Egyptian,3471,Egypt,Northern Africa,Africa,included
+Thai,3434,Thailand,South-eastern Asia,Asia,included
+Colombian,3276,Colombia,South America,Americas,included
+Malaysian,3228,Malaysia,South-eastern Asia,Asia,included
+Belarusian,2923,Belarus,Eastern Europe,Europe,included
+Uruguayan,2834,Uruguay,South America,Americas,included
+Albanian,2742,Albania,Southern Europe,Europe,included
+Ghanaian,2546,Ghana,Western Africa,Africa,included
+Estonian,2536,Estonia,Northern Europe,Europe,included
+Lithuanian,2474,Lithuania,Northern Europe,Europe,included
+Taiwanese,2433,,,,excluded: not a UN member state
+Cuban,2423,Cuba,Caribbean,Americas,included
+Venezuelan,2422,Venezuela,South America,Americas,included
+Catalan,2147,,,,excluded: ethnolinguistic or substate community
+Latvian,2117,Latvia,Northern Europe,Europe,included
+Bangladeshi,2045,Bangladesh,Southern Asia,Asia,included
+Kenyan,2012,Kenya,Eastern Africa,Africa,included
+Armenian,2001,Armenia,Western Asia,Asia,included
+Algerian,1991,Algeria,Northern Africa,Africa,included
+Dominican,1976,,,,excluded: label denotes more than one state
+Peruvian,1902,Peru,South America,Americas,included
+Saudi,1871,Saudi Arabia,Western Asia,Asia,included
+Moroccan,1822,Morocco,Northern Africa,Africa,included
+Jamaican,1778,Jamaica,Caribbean,Americas,included
+Tamil,1749,,,,excluded: ethnolinguistic or substate community
+Azerbaijani,1664,Azerbaijan,Western Asia,Asia,included
+Singaporean,1646,Singapore,South-eastern Asia,Asia,included
+Vietnamese,1572,Viet Nam,South-eastern Asia,Asia,included
+Iraqi,1566,Iraq,Western Asia,Asia,included
+Lebanese,1558,Lebanon,Western Asia,Asia,included
+Macedonian,1374,North Macedonia,Southern Europe,Europe,included
+Tunisian,1340,Tunisia,Northern Africa,Africa,included
+Ugandan,1316,Uganda,Eastern Africa,Africa,included
+Syrian,1309,Syria,Western Asia,Asia,included
+Cameroonian,1286,Cameroon,Middle Africa,Africa,included
+Cypriot,1271,Cyprus,Western Asia,Asia,included
+Paraguayan,1266,Paraguay,South America,Americas,included
+Moldovan,1250,Moldova,Eastern Europe,Europe,included
+Basque,1202,,,,excluded: ethnolinguistic or substate community
+Montenegrin,1194,Montenegro,Southern Europe,Europe,included
+Burmese,1180,Myanmar,South-eastern Asia,Asia,included
+Ecuadorian,1093,Ecuador,South America,Americas,included
+Senegalese,1029,Senegal,Western Africa,Africa,included
+Afghan,973,Afghanistan,Southern Asia,Asia,included
+Nepalese,967,Nepal,Southern Asia,Asia,included
+Ethiopian,917,Ethiopia,Eastern Africa,Africa,included
+Maltese,829,Malta,Southern Europe,Europe,included
+Bolivian,822,Bolivia,South America,Americas,included
+Tanzanian,784,Tanzania,Eastern Africa,Africa,included
+Emirati,777,United Arab Emirates,Western Asia,Asia,included
+Samoan,746,Samoa,Polynesia,Oceania,included
+Namibian,736,Namibia,Southern Africa,Africa,included
+Guinean,731,Guinea,Western Africa,Africa,included
+Guatemalan,704,Guatemala,Central America,Americas,included
+Haitian,702,Haiti,Caribbean,Americas,included
+Qatari,685,Qatar,Western Asia,Asia,included
+Palestinian,660,,,,excluded: not a UN member state
+Zambian,638,Zambia,Eastern Africa,Africa,included
+Salvadoran,634,El Salvador,Central America,Americas,included
+Mongolian,631,Mongolia,Eastern Asia,Asia,included
+Angolan,630,Angola,Middle Africa,Africa,included
+Honduran,626,Honduras,Central America,Americas,included
+Jordanian,613,Jordan,Western Asia,Asia,included
+Panamanian,593,Panama,Central America,Americas,included
+Tongan,570,Tonga,Polynesia,Oceania,included
+Kuwaiti,496,Kuwait,Western Asia,Asia,included
+Malian,482,Mali,Western Africa,Africa,included
+Barbadian,466,Barbados,Caribbean,Americas,included
+Cambodian,451,Cambodia,South-eastern Asia,Asia,included
+Guyanese,448,Guyana,South America,Americas,included
+Sudanese,436,Sudan,Northern Africa,Africa,included
+Yemeni,403,Yemen,Western Asia,Asia,included
+Liberian,368,Liberia,Western Africa,Africa,included
+Burkinabé,362,Burkina Faso,Western Africa,Africa,included
+Nicaraguan,357,Nicaragua,Central America,Americas,included
+Faroese,355,,,,excluded: dependency or autonomous territory
+Libyan,339,Libya,Northern Africa,Africa,included
+Bermudian,338,,,,excluded: dependency or autonomous territory
+Rwandan,337,Rwanda,Eastern Africa,Africa,included
+Tibetan,332,,,,excluded: ethnolinguistic or substate community
+Mauritian,329,Mauritius,Eastern Africa,Africa,included
+Georgian,328,Georgia,Western Asia,Asia,included
+Botswana,315,Botswana,Southern Africa,Africa,included
+Bahraini,297,Bahrain,Western Asia,Asia,included
+Bahamian,292,Bahamas,Caribbean,Americas,included
+Malagasy,290,Madagascar,Eastern Africa,Africa,included
+Gambian,276,Gambia,Western Africa,Africa,included
+Malawian,274,Malawi,Eastern Africa,Africa,included
+Togolese,264,Togo,Western Africa,Africa,included
+Mozambican,263,Mozambique,Eastern Africa,Africa,included
+Surinamese,250,Suriname,South America,Americas,included
+Beninese,249,Benin,Western Africa,Africa,included
+Sammarinese,248,San Marino,Southern Europe,Europe,included
+Omani,247,Oman,Western Asia,Asia,included
+Equatoguinean,242,Equatorial Guinea,Middle Africa,Africa,included
+Andorran,236,Andorra,Southern Europe,Europe,included
+Gabonese,226,Gabon,Middle Africa,Africa,included
+Maldivian,191,Maldives,Southern Asia,Asia,included
+Manx,188,,,,excluded: dependency or autonomous territory
+Belizean,186,Belize,Central America,Americas,included
+Bhutanese,180,Bhutan,Southern Asia,Asia,included
+Nigerien,179,Niger,Western Africa,Africa,included
+Burundian,175,Burundi,Eastern Africa,Africa,included
+Chadian,174,Chad,Middle Africa,Africa,included
+Grenadian,174,Grenada,Caribbean,Americas,included
+Eritrean,167,Eritrea,Eastern Africa,Africa,included
+Breton,148,,,,excluded: ethnolinguistic or substate community
+Vanuatuan,146,Vanuatu,Melanesia,Oceania,included
+Somali,145,Somalia,Eastern Africa,Africa,included
+Bruneian,144,Brunei,South-eastern Asia,Asia,included
+Swazi,143,Eswatini,Southern Africa,Africa,included
+Gibraltarian,123,,,,excluded: dependency or autonomous territory
+Mauritanian,120,Mauritania,Western Africa,Africa,included
+Aruban,117,,,,excluded: dependency or autonomous territory
+Slovene,111,,,,excluded: noun-form fragment of a missing class
+Bosniak,102,,,,excluded: ethnolinguistic or substate community
+Turk,99,,,,excluded: noun-form fragment of a missing class
+Syriac,98,,,,excluded: ethnolinguistic or substate community
+Finn,85,,,,excluded: noun-form fragment of a missing class
+Tuvaluan,83,Tuvalu,Polynesia,Oceania,excluded: fewer than 100 unique names
+Uzbek,78,Uzbekistan,Central Asia,Asia,excluded: fewer than 100 unique names
+Tajik,77,Tajikistan,Central Asia,Asia,excluded: fewer than 100 unique names
+Comorian,68,Comoros,Eastern Africa,Africa,excluded: fewer than 100 unique names
+Djiboutian,68,Djibouti,Eastern Africa,Africa,excluded: fewer than 100 unique names
+Sotho,62,,,,excluded: ethnolinguistic or substate community
+Serb,56,,,,excluded: noun-form fragment of a missing class
+I-Kiribati,51,Kiribati,Micronesia,Oceania,excluded: fewer than 100 unique names
+Congolese,44,,,,excluded: label denotes more than one state
+Palauan,44,Palau,Micronesia,Oceania,excluded: fewer than 100 unique names
+Dane,41,,,,excluded: noun-form fragment of a missing class
+Nauruan,40,Nauru,Micronesia,Oceania,excluded: fewer than 100 unique names
+Marshallese,40,Marshall Islands,Micronesia,Oceania,excluded: fewer than 100 unique names
+Lao,33,Laos,South-eastern Asia,Asia,excluded: fewer than 100 unique names
+Kazakh,31,Kazakhstan,Central Asia,Asia,excluded: fewer than 100 unique names
+Kyrgyz,20,Kyrgyzstan,Central Asia,Asia,excluded: fewer than 100 unique names
+Vincentian,10,Saint Vincent and the Grenadines,Caribbean,Americas,excluded: fewer than 100 unique names
